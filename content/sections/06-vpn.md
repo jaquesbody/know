@@ -19,13 +19,15 @@ further_reading:
     url: "https://protonvpn.com/what-is-a-vpn"
   - label: "Untraceable Digital Dissident: VPN Security"
     url: "https://untraceabledigitaldissident.com/why-you-want-your-own-router/"
+  - label: "VPN Scorecard: Proton VPN"
+    url: "https://vpnscorecard.com/vpn/proton-vpn"
 ---
 
 **What is it?** A VPN creates an encrypted tunnel between your device and a VPN server. All your internet traffic passes through this server, masking your real IP address and location from the websites you visit.
 
 **What about privacy?** Without a VPN, your ISP can see every unencrypted site you visit and can throttle your speed for specific activities like streaming. On public Wi-Fi, anyone on the same network can intercept your data — passwords, emails — if the site doesn't use HTTPS.
 
-We recommend **Proton VPN** — open-source, based in Switzerland with strong privacy laws, and a strict no-logs policy.
+We recommend **Proton VPN** — open-source, based in Switzerland with strong privacy laws, and a strict no-logs policy. For an independent look at what it does well and where it falls short, read [VPN Scorecard's assessment](https://vpnscorecard.com/vpn/proton-vpn).
 
 - [ ] Download the app from [Proton.me/vpn](https://proton.me/vpn).
 - [ ] Create a free account — no credit card required.
