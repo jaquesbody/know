@@ -8,6 +8,8 @@ benefits: []
 further_reading:
   - label: "Just Delete Me"
     url: "https://justdeleteme.xyz"
+  - label: "f*ck Data Brokers — Local Request Workflow"
+    url: "https://databrokers.dev/"
   - label: "Cover Your Tracks"
     url: "https://coveryourtracks.eff.org"
   - label: "IP Leak"
